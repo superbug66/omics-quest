@@ -55,6 +55,7 @@ PengPlot4 <- ggplot(data = peng_data_new, aes(x = bill_len, y = bill_dep, colour
   scale_colour_poison("Haureoguttatum", type = "discrete", direction = 1) +
   labs(title = "Comparing bill dimensions", x = "Bill Length (mm)", y = "Bill Depth (mm)")
 
+<<<<<<< HEAD
 # Plot 5: Bill length vs Bill depth across species with poison_palette()
 PengPlot5 <- ggplot(data = peng_data_new, aes(x = body_mass, y = species, colour = sex)) + 
   geom_boxplot() +
@@ -64,6 +65,10 @@ PengPlot5 <- ggplot(data = peng_data_new, aes(x = body_mass, y = species, colour
 
 #collating the plots into a tibble lst 
 plots <- tibble::lst(PengPlot1,PengPlot1.1,PengPlot2,PengPlot3,PengPlot4,PengPlot5)
+=======
+#collating the plots into a tibble lst 
+plots <- tibble::lst(PengPlot1,PengPlot1.1,PengPlot2,PengPlot3,PengPlot4)
+>>>>>>> level-00-R-survival-kit
 
 #saving all the plots as individual .png files in the PengPlots folder
 for(name in names(plots)){
